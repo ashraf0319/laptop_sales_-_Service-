@@ -1,0 +1,34 @@
+# -------------------------
+# 🔥 BACKEND (Node.js)
+# -------------------------
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build & temp
+dist/
+build/
+tmp/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Uploads folder (optional)
+uploads/
